@@ -1,0 +1,47 @@
+1
+00:00:01,050 --> 00:00:03,850
+There's a big update for Packhold and Stowhold.
+
+2
+00:00:04,120 --> 00:00:04,950
+Let's take a look!
+
+3
+00:00:05,480 --> 00:00:08,839
+The menus have a new look, made from the leather of your pack,
+
+4
+00:00:09,060 --> 00:00:10,449
+and the wood of your chest.
+
+5
+00:00:10,960 --> 00:00:12,310
+Packhold gets a harness.
+
+6
+00:00:12,779 --> 00:00:15,460
+Hang up your bed, your lantern and your campfire,
+
+7
+00:00:15,710 --> 00:00:17,500
+and carry the whole camp with you.
+
+8
+00:00:18,030 --> 00:00:21,350
+And Stowhold gets thirteen new special chests.
+
+9
+00:00:21,870 --> 00:00:23,079
+One stands guard.
+
+10
+00:00:23,469 --> 00:00:24,940
+One ages your cheese.
+
+11
+00:00:25,289 --> 00:00:27,109
+And one walks along behind you.
+
+12
+00:00:27,589 --> 00:00:30,429
+All of it, in the new versions on CurseForge.
